@@ -11,7 +11,7 @@ treesitter.setup()
 treesitter.install({ "lua", "vim", "vimdoc", "python", "bash", "markdown" })
 
 vim.api.nvim_create_autocmd("FileType", {
-  pattern = { "lua", "vim", "vimdoc", "python", "bash", "markdown" },
+  pattern = { "lua", "vim", "vimdoc", "python", "bash", "sh", "markdown" },
   callback = function()
     vim.treesitter.start()
     vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
